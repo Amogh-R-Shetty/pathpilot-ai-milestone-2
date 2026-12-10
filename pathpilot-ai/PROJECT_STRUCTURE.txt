@@ -1,0 +1,20 @@
+pathpilot-ai/
+├── app/
+│   ├── api/auth/ (register, login, me, logout)
+│   ├── api/roadmaps/ (CRUD)
+│   ├── api/ai/ (roadmap, skills, projects, resume)
+│   ├── dashboard/
+│   ├── assessment/
+│   ├── roadmap/
+│   ├── skills/
+│   ├── projects/
+│   ├── resume/
+│   ├── login/
+│   ├── register/
+│   ├── globals.css
+│   └── layout.js
+├── components/ (AppShell, AuthForm, AuthProvider)
+├── lib/ (auth, ai, mongodb, validators)
+├── .env.example
+├── README.md
+└── package.json

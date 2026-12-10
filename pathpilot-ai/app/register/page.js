@@ -1,0 +1,1 @@
+import AuthForm from "@/components/AuthForm";export default function Page(){return <main className="grid min-h-screen place-items-center px-5"><div className="card w-full max-w-lg p-8 md:p-12"><AuthForm mode="register"/></div></main>}
